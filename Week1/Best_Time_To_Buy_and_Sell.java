@@ -19,6 +19,7 @@ public class Best_Time_To_Buy_and_Sell {
                 maxp = Math.max(maxp, cost[i] - buy);
             }
         }
+        sc.close();
         if (maxp == Integer.MIN_VALUE) {
             System.out.println(0);
             return;

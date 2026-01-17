@@ -1,63 +1,57 @@
-📅 Week 1 – Revision & Challenge Zone
-📌 Overview
+# 📅 Week 1 – Revision & Challenge Zone
+---
 
-Week 1 focused on strengthening core problem-solving fundamentals through a balanced set of revision problems and challenge-level questions. The aim was to revise important concepts and apply them to real competitive programming problems.
+## 📌 Overview
+Week 1 focused on strengthening **core problem-solving fundamentals** through a balanced set of **revision problems** and **challenge-level questions**.  
+The aim was to revise important concepts and apply them to **real competitive programming problems**.
 
-📊 Problem Distribution
+---
 
-Total Problems Solved: 12
+## 📊 Problem Distribution
+- **Total Problems Solved:** 12  
+- **Revision Problems:** 6  
+- **Challenge Problems:** 6  
 
-Revision Problems: 6
+---
 
-Challenge Problems: 6
+## 🔁 Revision Problems (6)
+These problems were selected to revise key **data structures and algorithmic concepts**:
 
-🔁 Revision Problems (6)
+- 🔹 **3Sum**
+- 🔹 **Best Time to Buy and Sell Stock**
+- 🔹 **First Missing Positive**
+- 🔹 **Index of First Occurrence**
+- 🔹 **Median of Two Sorted Arrays**
+- 🔹 **Sieve of Eratosthenes**
 
-These problems were selected to revise key data structures and algorithmic concepts.
+> 📌 **Focus:** Arrays, searching, mathematical logic, and optimization techniques.
 
-3Sum
+---
 
-Best Time to Buy and Sell Stock
+## ⚔️ Challenge Problems (6)
+Competitive programming problems sourced from **SPOJ** and **Codeforces** to improve analytical depth:
 
-First Missing Positive
+- ⚡ **ADA and Fence** *(SPOJ)*
+- ⚡ **Ehab Fails to Be Thanos** *(Codeforces)*
+- ⚡ **Hotels Along the Croatian Coast** *(SPOJ)*
+- ⚡ **Music in Car** *(Codeforces)*
+- ⚡ **Remove the Substring (Easy Version)** *(Codeforces)*
+- ⚡ **SHINCHARD – Minimum Time to Cross the Bridge*
 
-Index of First Occurrence
+> 📌 **Focus:** Edge cases, greedy logic, constraint handling, and efficient solutions.
 
-Median of Two Sorted Arrays
+---
 
-Sieve of Eratosthenes
+## 🎯 Learning Outcomes
+✔ Revised important algorithmic concepts  
+✔ Improved confidence in solving standard problems  
+✔ Gained exposure to competitive programming challenges  
+✔ Built a strong foundation for upcoming weeks  
 
-📌 Focus: Arrays, searching, mathematical logic, and optimization techniques.
+---
 
-⚔️ Challenge Problems (6)
-
-Competitive programming problems sourced from platforms like SPOJ and Codeforces to improve analytical and problem-solving depth.
-
-ADA and Fence (SPOJ)
-
-Ehab Fails to Be Thanos (Codeforces)
-
-Hotels Along the Croatian Coast (SPOJ)
-
-Music in Car (Codeforces)
-
-Remove the Substring (Easy Version) (Codeforces)
-
-SHINCHARD – Minimum Time to Cross the Bridge
-
-📌 Focus: Edge cases, greedy logic, constraints handling, and efficient solutions.
-
-🎯 Learning Outcomes
-
-Revised important algorithmic concepts
-
-Improved confidence in solving standard problems
-
-Gained exposure to competitive programming challenges
-
-Built a strong base for upcoming weeks
-
-📂 Folder Structure
+## 📂 Folder Structure
+```text
 Week-1/
 │── Revision/
 │   ├── 3Sum.java

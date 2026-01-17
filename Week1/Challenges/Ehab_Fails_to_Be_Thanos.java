@@ -18,5 +18,6 @@ public class Ehab_Fails_to_Be_Thanos {
                 System.out.print(arr[i] + " ");
             }
         }
+        sc.close();
     }
 }
