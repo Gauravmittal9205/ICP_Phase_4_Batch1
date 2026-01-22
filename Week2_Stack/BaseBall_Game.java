@@ -18,21 +18,30 @@ public class BaseBall_Game {
     public static int calPoints(String[] arr) {
         Stack<String> st = new Stack<>();
         for (int i = 0; i < arr.length; i++) {
+            // agar character C hai to remove previous ele
             if (arr[i].equals("C")) {
                 st.pop();
-            } else if (arr[i].equals("D")) {
+            } 
+            // agar character D hai to double the previous ele and push it again in stack
+            else if (arr[i].equals("D")) {
                 int num = Integer.parseInt(st.peek());
                 st.push(String.valueOf(2 * num));
-            } else if (arr[i].equals("+")) {
+            }
+            // agar character + hai to previous two ele ko add krdo then unke result ko push krdo stack mai
+            else if (arr[i].equals("+")) {
                 int num1 = Integer.parseInt(st.pop());
                 int num2 = Integer.parseInt(st.pop());
                 st.push(String.valueOf(num2));
                 st.push(String.valueOf(num1));
                 st.push(String.valueOf(num1 + num2));
-            } else {
+            } 
+            // Iske alawa character digit hi hoga push it in stack
+            else {
                 st.push(arr[i]);
             }
         }
+
+        // At last stack mai jo bhi hai uska total krke treturn krdo
         int ans = 0;
         while (!st.empty()) {
             ans += Integer.parseInt(st.pop());

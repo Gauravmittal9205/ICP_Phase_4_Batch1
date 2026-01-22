@@ -19,11 +19,14 @@ public class Delete_Middle_Element_of_a_Stack {
         // code here
         Stack<Integer> st = new Stack<>();
         int size = s.size();
+        // stack ke size ke half ele ek dusri stack mai daldo
         int n = size / 2;
         for (int i = 0; i <= n; i++) {
             st.push(s.pop());
         }
+        // new stack pr top pr ab middle ele hoga so remove it
         st.pop();
+        //wapas bache hue ele ko original stack mai daldo
         while (!st.empty()) {
             s.push(st.pop());
         }
